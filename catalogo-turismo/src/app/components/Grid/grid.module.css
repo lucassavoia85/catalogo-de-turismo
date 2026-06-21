@@ -1,0 +1,7 @@
+.grid {
+     background-color: rgb(0, 170, 248);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+    padding: 1rem;
+}

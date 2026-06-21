@@ -1,0 +1,24 @@
+.header {
+    background-color: rgb(0, 170, 248);
+    padding: 1rem 2rem;
+    color: white;
+}
+.header_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header_logo{
+    font-size:1.5rem;
+    font-weight: bold;
+    text-decoration:dashed;
+    color: white;
+}
+.header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1rem;
+}
+.header_nav a:hover {
+    color: lightgray;
+}
